@@ -6,93 +6,81 @@
 <title>Seka Wira Tamma Aji Firdana</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE personal site, calm and direct, a student showing real work
-   IDEA an octagonal compass from a geometry notebook: eight directions, three lit
-   PICTURE the OCTAGON compass, drawn large on the green band, focus spokes heavy
-   COLOUR white ground, ink #0b0b10, signal green #00a862 band, mist #eafaf2; night #07130d
-   TYPE Space Grotesk 500/700 for display + Inter for text
-   LAYOUT nav, green hero (name + intro left, compass right), then full-width bands; phone: name, compass, links */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e6f4ec);--soft:light-dark(#4a5550,#9fb8ab);--green:#00a862;--ongreen:#04140c;--mist:light-dark(#eafaf2,#0d2219);--rule:light-dark(#d7e6dd,#1d3a2c);--pill:light-dark(#ffffff,#123024)}
+   COLOUR black and white only: ink #000, paper #fff, grey for secondary text; dark mode flips them
+   TYPE Medium-style: serif body (Charter, Source Serif 4 fallback), sans headings and UI (Inter)
+   LAYOUT nav, inverted hero (name + intro), then full-width bands */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--ink:light-dark(#000000,#ffffff);--soft:light-dark(#595959,#a6a6a6);--mist:light-dark(#f2f2f2,#121212);--rule:light-dark(#e0e0e0,#2b2b2b);--serif:charter,"Bitstream Charter","Sitka Text",Cambria,"Source Serif 4",Georgia,serif;--sans:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--serif);overflow-x:clip}
 a{color:inherit}
 img{max-width:100%}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--sans);letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
 h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
-h3{font-size:20px;font-weight:500}
+h3{font-size:20px;font-weight:600}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
-.brand{display:flex;align-items:center;gap:10px;font:700 18px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
-.brand svg{width:26px;height:26px}
-nav a.link{text-decoration:none;font-weight:500;padding:10px 2px;border-bottom:2px solid transparent}
-nav a.link:hover,nav a.link:focus-visible{border-color:var(--green);outline:none}
-.hero{background:var(--green);color:var(--ongreen)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"t fig" "txt fig";column-gap:clamp(20px,4vw,56px);align-items:center}
-.hero .t{grid-area:t;align-self:end}
-.hero .txt{grid-area:txt;align-self:start}
-.hero .fig{grid-area:fig}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px var(--sans);text-decoration:none;margin-right:auto}
+.brand b{display:grid;place-items:center;width:26px;height:26px;border-radius:4px;background:var(--ink);color:var(--bg);font-size:15px}
+nav a.link{font-family:var(--sans);font-size:15px;text-decoration:none;font-weight:500;padding:10px 2px;border-bottom:2px solid transparent}
+nav a.link:hover,nav a.link:focus-visible{border-color:var(--ink);outline:none}
+.hero{background:var(--ink);color:var(--bg)}
+.hero{padding-block:clamp(56px,9vw,128px)}
 .hero h1{font-size:clamp(40px,5.6vw,76px);font-weight:700}
-.hero .lead{font-size:clamp(17px,1.6vw,20px);max-width:34em;margin-top:20px}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);max-width:34em;margin-top:24px}
 .brand span{display:inline}
-.hero .now{margin-top:18px;font-size:16px;max-width:34em}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ongreen)}
-.btn.solid{background:var(--ongreen);color:#eafaf2}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px var(--sans);text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--bg);color:var(--ink);border-color:var(--bg)}
 .btn:hover{transform:translateY(-1px)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.fig{position:relative;min-height:420px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.fig text{font:500 15px Inter,sans-serif;fill:var(--ongreen)}
-.fig .dim{opacity:.55}
+.btn:focus-visible{outline:3px solid currentColor;outline-offset:2px}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,4vw,64px)}
 .intro{color:var(--soft);margin-top:14px;max-width:28em}
 .work{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .work li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--rule)}
 .work p{color:var(--soft);grid-column:1}
-.work h3 a{text-decoration-color:var(--green);text-underline-offset:4px;text-decoration-thickness:2px}
+.work h3 a{text-decoration-color:var(--ink);text-underline-offset:4px;text-decoration-thickness:2px}
 .tags{grid-column:1;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--mist)}
-.state{grid-column:2;grid-row:1;align-self:start;font-size:13px;font-weight:600;white-space:nowrap;padding:4px 12px;border-radius:999px;border:1px solid var(--rule)}
-.state.live{background:var(--green);color:var(--ongreen);border-color:var(--green)}
+.tags span{font:13px var(--sans);padding:3px 10px;border-radius:999px;background:var(--mist)}
+.state{grid-column:2;grid-row:1;align-self:start;font:600 13px var(--sans);font-weight:600;white-space:nowrap;padding:4px 12px;border-radius:999px;border:1px solid var(--rule)}
+.state.live{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mist{background:var(--mist)}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:32px}
-.cols h3{padding-bottom:10px;border-bottom:2px solid var(--green);margin-bottom:12px}
+.cols h3{padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
 .cols ul{margin:0;padding:0;list-style:none}
 .cols li{padding:8px 0;border-bottom:1px solid var(--rule)}
-.cols li small{display:block;color:var(--soft);font-size:14px}
+.cols li small{display:block;color:var(--soft);font:14px var(--sans)}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
 .duo p+p{margin-top:12px}
 .duo .links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px}
-.duo .links a{font-weight:600;text-decoration-color:var(--green);text-underline-offset:4px;text-decoration-thickness:2px;padding:6px 0}
-.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:32px;border-top:3px solid var(--green)}
+.duo .links a{font:600 16px var(--sans);text-decoration-color:var(--ink);text-underline-offset:4px;text-decoration-thickness:2px;padding:6px 0}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:32px;border-top:3px solid var(--ink)}
 .path div{padding:16px 16px 0 0;position:relative}
-.path div::before{content:"";position:absolute;top:-9px;left:0;width:14px;height:14px;border-radius:3px;transform:rotate(22.5deg);background:var(--green)}
-.path b{display:block;font:700 18px "Space Grotesk",sans-serif;margin-top:6px}
+.path div::before{content:"";position:absolute;top:-9px;left:0;width:14px;height:14px;border-radius:3px;transform:rotate(22.5deg);background:var(--ink)}
+.path b{display:block;font:700 18px var(--sans);margin-top:6px}
 .path span{color:var(--soft);font-size:15px}
-footer{background:var(--ongreen);color:#e6f4ec}
-footer h2{color:#fff}
+footer{background:var(--ink);color:var(--bg)}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
 .contact{list-style:none;margin:0;padding:0}
-.contact li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #1f3d2f}
-.contact a{color:#7ff0b8;text-underline-offset:4px;overflow-wrap:anywhere}
-.fine{font-size:13px;color:#9fb8ab;margin-top:24px}
-@media(prefers-reduced-motion:no-preference){.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "fig" "txt"}.hero .fig{margin-block:16px}.split,footer .wrap{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.path{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
-@media(max-width:600px){.cols,.duo{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px;margin-block:8px}.brand span{display:none}nav .wrap{gap:8px 16px}.work li{grid-template-columns:minmax(0,1fr)}.state{grid-column:1;grid-row:auto;justify-self:start}nav a.link{font-size:15px}}
+.contact li{font-family:var(--sans);font-size:16px;display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
+.contact a{color:inherit;text-underline-offset:4px;overflow-wrap:anywhere}
+.fine{font:13px var(--sans);opacity:.7;margin-top:24px}
+@media(max-width:860px){.split,footer .wrap{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.path{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+@media(max-width:600px){.cols,.duo{grid-template-columns:minmax(0,1fr)}.brand span{display:none}nav .wrap{gap:8px 16px}.work li{grid-template-columns:minmax(0,1fr)}.state{grid-column:1;grid-row:auto;justify-self:start}nav a.link{font-size:15px}}
 </style>
 </head>
 <body>
 <nav aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="8,1 18,1 25,8 25,18 18,25 8,25 1,18 1,8" fill="#00a862"/><polygon points="10,6 16,6 20,10 20,16 16,20 10,20 6,16 6,10" fill="none" stroke="#04140c" stroke-width="2"/></svg><span>Wirafa</span></a>
+    <a class="brand" href="#top"><b aria-hidden="true">W</b><span>Wirafa</span></a>
     <a class="link" href="#work">Work</a>
     <a class="link" href="#activities">Activities</a>
     <a class="link" href="#teaching">Teaching</a>
@@ -105,14 +93,12 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
     <h1 class="t">Seka Wira Tamma Aji Firdana</h1>
     <div class="txt">
       <p class="lead">I study mathematics at Universitas Negeri Yogyakarta. Most days that means proofs and problem sets. The rest of the week goes into building things with JavaScript, learning front-end and AI through Asah, and tutoring English at Drill Education.</p>
-      <p class="now">OCTAGON is my eight-year plan: eight directions I want to grow in, worked on one at a time. Right now the lit ones are mathematics, code, and teaching.</p>
       <div class="btns">
         <a class="btn solid" href="https://github.com/Wirafada">GitHub</a>
         <a class="btn solid" href="https://www.linkedin.com/in/seka-wira-tamma-aji-firdana-8b5310313">LinkedIn</a>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
     </div>
-    <div class="fig" role="img" aria-label="Octagon compass with eight directions: Mathematics, Code, Data and ML, Research, Teaching, Writing, Languages, Design. Mathematics, Code and Teaching are highlighted."><svg id="compass"></svg></div>
   </div>
 </header>
 
@@ -180,7 +166,6 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
 <script>
 {
   const work = [
-    {name:"OCTAGON", text:"A command-line assistant that reads my Notion and tells me what matters today: deadlines, top three tasks, and which repos are due this month. Python standard library only, with tests.", tags:["Python","Notion API","CLI"], state:"In progress", live:true},
     {name:"OpenJob API", url:"https://github.com/Wirafada/openjob-api", text:"A solo REST API for job listings, companies, categories, applications and bookmarks. JWT access and refresh tokens, bcrypt for passwords, Joi for request validation, and a seven-table PostgreSQL schema managed with node-pg-migrate. It passes all 296 checks in the OpenJob API Test V1 Postman collection.", tags:["Node.js","Express.js","PostgreSQL","JWT"], state:"Done"},
     {name:"Bookshelf API", url:"https://github.com/Wirafada/bookshelf-api-dicoding", text:"CRUD endpoints for books with Nanoid IDs, plus filters by name, reading status and completion. Passes all 104 checks in Dicoding's Bookshelf API Postman collection.", tags:["Node.js","Express.js","Nanoid"], state:"Done"},
     {name:"Asah 2026 capstone", text:"Capstone project with my Asah team for a local business, Gurami Konsumsi Mang Ujang.", tags:["Team","Asah 2026"], state:"In progress", live:true},
@@ -207,48 +192,6 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
   document.getElementById("pathrow").innerHTML = path.map(p =>
     `<div><span>${p.when}</span><b>${p.what}</b><span>${p.note}</span></div>`).join("");
 
-  const dirs = [
-    {n:"Mathematics", s:"Math", on:true},
-    {n:"Code", s:"Code", on:true},
-    {n:"Data & ML", s:"Data"},
-    {n:"Research", s:"Research"},
-    {n:"Teaching", s:"Teach", on:true},
-    {n:"Writing", s:"Write"},
-    {n:"Languages", s:"Lang"},
-    {n:"Design", s:"Design"}
-  ];
-  const svg = document.getElementById("compass");
-  const draw = () => {
-    const W = svg.clientWidth, H = svg.clientHeight;
-    if (!W || !H) return;
-    const narrow = W < 460;
-    const pad = narrow ? 72 : 100;
-    const cx = W / 2, cy = H / 2;
-    const R = Math.max(60, Math.min(W / 2 - pad, H / 2 - 34));
-    const pt = (i, r) => {
-      const a = -Math.PI / 2 + i * Math.PI / 4;
-      return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
-    };
-    const oct = r => Array.from({length: 8}, (_, i) => pt(i + 0.5, r).map(v => v.toFixed(1)).join(",")).join(" ");
-    const per = 8 * 2 * R * Math.sin(Math.PI / 8);
-    let out = "";
-    [0.34, 0.67].forEach(k => { out += `<polygon points="${oct(R * k)}" fill="none" stroke="#04140c" stroke-opacity=".28" stroke-width="1"/>`; });
-    out += `<polygon class="draw" style="--len:${per.toFixed(0)}" points="${oct(R)}" fill="#04140c" fill-opacity=".06" stroke="#04140c" stroke-width="3" stroke-linejoin="round"/>`;
-    dirs.forEach((d, i) => {
-      const [x, y] = pt(i, R * 0.92);
-      out += `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#04140c" stroke-width="${d.on ? 5 : 1.5}" stroke-linecap="round" ${d.on ? "" : 'stroke-opacity=".45"'}/>`;
-      if (d.on) out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="#eafaf2" stroke="#04140c" stroke-width="3"/>`;
-      const [lx, ly] = pt(i, R + (narrow ? 18 : 26));
-      const c = Math.cos(-Math.PI / 2 + i * Math.PI / 4);
-      const anchor = Math.abs(c) < 0.2 ? "middle" : c > 0 ? "start" : "end";
-      out += `<text x="${lx.toFixed(1)}" y="${(ly + 5).toFixed(1)}" text-anchor="${anchor}" class="${d.on ? "" : "dim"}" font-weight="${d.on ? 700 : 500}">${narrow ? d.s : d.n}</text>`;
-    });
-    out += `<circle cx="${cx}" cy="${cy}" r="6" fill="#04140c"/>`;
-    svg.innerHTML = out;
-  };
-  const ro = new ResizeObserver(draw);
-  ro.observe(svg);
-  draw();
 }
 </script>
 </body>
