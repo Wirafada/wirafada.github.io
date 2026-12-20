@@ -3,7 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seka Wira Tamma Aji Firdana</title>
+<title>Seka Wira Tamma Aji Firdana (Wirafa): math student and web developer</title>
+<meta name="description" content="Portfolio of Seka Wira Tamma Aji Firdana (Wirafa), a mathematics student at Universitas Negeri Yogyakarta building Node.js and React projects, tutoring math and English, and training for math olympiads.">
+<meta name="author" content="Seka Wira Tamma Aji Firdana">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://wirafada.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%23fff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://wirafada.github.io/">
+<meta property="og:title" content="Seka Wira Tamma Aji Firdana (Wirafa)">
+<meta property="og:description" content="Mathematics student at UNY. Back-end and front-end projects, teaching, writing, and olympiad training.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Seka Wira Tamma Aji Firdana","alternateName":"Wirafa","url":"https://wirafada.github.io/","jobTitle":"Mathematics student","affiliation":{"@type":"CollegeOrUniversity","name":"Universitas Negeri Yogyakarta"},"knowsAbout":["Mathematics","Node.js","Express.js","PostgreSQL","React","UI/UX"],"sameAs":["https://github.com/Wirafada","https://www.linkedin.com/in/seka-wira-tamma-aji-firdana-8b5310313","https://www.instagram.com/wirafa_","https://www.kompasiana.com/sekawirafirdana0431","https://sajakwirafa.blogspot.com"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -88,14 +102,15 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
   </div>
 </nav>
 
+<main>
 <header class="hero band" id="top">
   <div class="wrap">
     <h1 class="t">Seka Wira Tamma Aji Firdana</h1>
     <div class="txt">
       <p class="lead">I study mathematics at Universitas Negeri Yogyakarta. Most days that means proofs and problem sets. The rest of the week goes into building things with JavaScript, learning front-end and AI through Asah, and tutoring English at Drill Education.</p>
       <div class="btns">
-        <a class="btn solid" href="https://github.com/Wirafada">GitHub</a>
-        <a class="btn solid" href="https://www.linkedin.com/in/seka-wira-tamma-aji-firdana-8b5310313">LinkedIn</a>
+        <a class="btn solid" rel="me" href="https://github.com/Wirafada">GitHub</a>
+        <a class="btn solid" rel="me" href="https://www.linkedin.com/in/seka-wira-tamma-aji-firdana-8b5310313">LinkedIn</a>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
     </div>
@@ -108,14 +123,42 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
       <h2>Things I'm building</h2>
       <p class="intro">Every class I take on Dicoding ends up as a repo. These are the ones worth a look, plus a couple of team projects.</p>
     </div>
-    <ul class="work" id="worklist"></ul>
+    <ul class="work" id="worklist">
+      <li><h3><a href="https://github.com/Wirafada/openjob-api">OpenJob API ↗</a></h3><span class="state">Done</span><p>A solo REST API for job listings, companies, categories, applications and bookmarks. JWT access and refresh tokens, bcrypt for passwords, Joi for request validation, and a seven-table PostgreSQL schema managed with node-pg-migrate. It passes all 296 checks in the OpenJob API Test V1 Postman collection.</p><div class="tags"><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>JWT</span></div></li>
+      <li><h3><a href="https://github.com/Wirafada/bookshelf-api-dicoding">Bookshelf API ↗</a></h3><span class="state">Done</span><p>CRUD endpoints for books with Nanoid IDs, plus filters by name, reading status and completion. Passes all 104 checks in Dicoding's Bookshelf API Postman collection.</p><div class="tags"><span>Node.js</span><span>Express.js</span><span>Nanoid</span></div></li>
+      <li><h3>Asah 2026 capstone</h3><span class="state live">In progress</span><p>Capstone project with my Asah team for a local business, Gurami Konsumsi Mang Ujang.</p><div class="tags"><span>Team</span><span>Asah 2026</span></div></li>
+      <li><h3>Palm oil quality research proposal</h3><span class="state">Submitted</span><p>For the BPDP 2026 student research competition: estimating the quality of cooking palm oil with multimodal sensors and machine learning.</p><div class="tags"><span>Research</span><span>Machine learning</span><span>Sensors</span></div></li>
+      <li><h3>BESMART redesign</h3><span class="state">Submitted</span><p>DIMAS-TI 2026, UI/UX track. A team of three redesigning the student experience of BESMART, UNY's learning platform.</p><div class="tags"><span>UI/UX</span><span>Figma</span><span>Team</span></div></li>
+      <li><h3>Notes app</h3><span class="state">Class project</span><p>A single-page notes app in React with Context and custom hooks, talking to a REST API.</p><div class="tags"><span>React</span><span>JavaScript</span></div></li>
+    </ul>
   </div>
 </section>
 
 <section class="band mist" id="activities">
   <div class="wrap">
     <h2>Awards and activities</h2>
-    <div class="cols" id="cols"></div>
+    <div class="cols" id="cols">
+      <div><h3>Awards</h3><ul>
+      <li>3rd runner-up, National Inspiring Short Story Writing Olympiad 2025–2026<small>Global House National Olympic Committee, Jan 2026</small></li>
+      <li>3rd place, short story writing, FLS3N Jombang Regency<small>Jombang Branch Office of Education, Jun 2025</small></li>
+      <li>1st place, non-fiction narrative writing<small>SMA Negeri Mojoagung, Jan 2025</small></li></ul></div>
+      <div><h3>Competitions</h3><ul>
+      <li>DIMAS-TI 2026<small>UI/UX, team entry</small></li>
+      <li>BPDP student research competition 2026<small>Research proposal</small></li>
+      <li>LEMM National 2026<small>Participant</small></li>
+      <li>Preparing: ONMIPA-PT and IMC<small>University math olympiads</small></li></ul></div>
+      <div><h3>Organisations</h3><ul>
+      <li>DEPDIKMAT (Departemen Pendidikan Matematika)<small>Vice chair, Sep 2026–present</small></li>
+      <li>SPARTA 26 (Sport and Art Mathematic)<small>Vice chair of the organising committee, Oct 2026</small></li>
+      <li>Class arts night (PENSI Angkatan)<small>Script lead</small></li>
+      <li>Course representative<small>Liaison between class and lecturer</small></li></ul></div>
+      <div><h3>Learning</h3><ul>
+      <li>Asah led by Dicoding<small>Front-End AI Developer track, 2026, in progress</small></li>
+      <li>Coding Camp 2026 by DBS Foundation<small>Full-Stack Developer track</small></li>
+      <li>Microsoft Elevate Training Center × Dicoding<small>Python, data processing, Microsoft Fabric, machine learning, generative AI on Azure</small></li>
+      <li>Digital Marketing Professional Certification<small>LPK Lentera Azzahra Center, Apr 2024</small></li>
+      <li>Languages<small>Indonesian, English (intermediate)</small></li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -142,57 +185,33 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);ga
 <section class="band mist" id="path">
   <div class="wrap">
     <h2>Where I am on the path</h2>
-    <div class="path" id="pathrow"></div>
+    <div class="path" id="pathrow">
+      <div><span>2026</span><b>Mathematics, UNY</b><span>First year, expected to graduate in 2030</span></div>
+      <div><span>2026</span><b>Asah, Coding Camp, Microsoft Elevate</b><span>Back-end, front-end, AI, cloud</span></div>
+      <div><span>Now</span><b>Olympiad training</b><span>Calculus and combinatorics</span></div>
+      <div><span>Next</span><b>Research and study abroad</b><span>Building toward a graduate scholarship</span></div>
+    </div>
   </div>
 </section>
+
+</main>
 
 <footer class="band" id="contact">
   <div class="wrap">
     <div>
       <h2>Say hello</h2>
       <p style="margin-top:14px;max-width:30em">I'm looking for a front-end or AI internship. Also open to tutoring work, and to anyone preparing for math competitions who wants a study partner.</p>
-      <p class="fine">Last updated November 2026. Projects marked in progress aren't finished yet.</p>
+      <p class="fine">Last updated December 2026. Projects marked in progress aren't finished yet.</p>
     </div>
     <ul class="contact">
       <li><span>Email</span><a href="mailto:wirafirdana@gmail.com">wirafirdana@gmail.com</a></li>
-      <li><span>GitHub</span><a href="https://github.com/Wirafada">github.com/Wirafada</a></li>
-      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/seka-wira-tamma-aji-firdana-8b5310313">Seka Wira Tamma Aji Firdana</a></li>
-      <li><span>Instagram</span><a href="https://www.instagram.com/wirafa_">@wirafa_</a></li>
+      <li><span>GitHub</span><a rel="me" href="https://github.com/Wirafada">github.com/Wirafada</a></li>
+      <li><span>LinkedIn</span><a rel="me" href="https://www.linkedin.com/in/seka-wira-tamma-aji-firdana-8b5310313">Seka Wira Tamma Aji Firdana</a></li>
+      <li><span>Instagram</span><a rel="me" href="https://www.instagram.com/wirafa_">@wirafa_</a></li>
       <li><span>Kompasiana</span><a href="https://www.kompasiana.com/sekawirafirdana0431">sekawirafirdana0431</a></li>
     </ul>
   </div>
 </footer>
 
-<script>
-{
-  const work = [
-    {name:"OpenJob API", url:"https://github.com/Wirafada/openjob-api", text:"A solo REST API for job listings, companies, categories, applications and bookmarks. JWT access and refresh tokens, bcrypt for passwords, Joi for request validation, and a seven-table PostgreSQL schema managed with node-pg-migrate. It passes all 296 checks in the OpenJob API Test V1 Postman collection.", tags:["Node.js","Express.js","PostgreSQL","JWT"], state:"Done"},
-    {name:"Bookshelf API", url:"https://github.com/Wirafada/bookshelf-api-dicoding", text:"CRUD endpoints for books with Nanoid IDs, plus filters by name, reading status and completion. Passes all 104 checks in Dicoding's Bookshelf API Postman collection.", tags:["Node.js","Express.js","Nanoid"], state:"Done"},
-    {name:"Asah 2026 capstone", text:"Capstone project with my Asah team for a local business, Gurami Konsumsi Mang Ujang.", tags:["Team","Asah 2026"], state:"In progress", live:true},
-    {name:"Palm oil quality research proposal", text:"For the BPDP 2026 student research competition: estimating the quality of cooking palm oil with multimodal sensors and machine learning.", tags:["Research","Machine learning","Sensors"], state:"Submitted"},
-    {name:"BESMART redesign", text:"DIMAS-TI 2026, UI/UX track. A team of three redesigning the student experience of BESMART, UNY's learning platform.", tags:["UI/UX","Figma","Team"], state:"Submitted"},
-    {name:"Notes app", text:"A single-page notes app in React with Context and custom hooks, talking to a REST API.", tags:["React","JavaScript"], state:"Class project"}
-  ];
-  const cols = [
-    {title:"Awards", items:[["3rd runner-up, National Inspiring Short Story Writing Olympiad 2025–2026","Global House National Olympic Committee, Jan 2026"],["3rd place, short story writing, FLS3N Jombang Regency","Jombang Branch Office of Education, Jun 2025"],["1st place, non-fiction narrative writing","SMA Negeri Mojoagung, Jan 2025"]]},
-    {title:"Competitions", items:[["DIMAS-TI 2026","UI/UX, team entry"],["BPDP student research competition 2026","Research proposal"],["LEMM National 2026","Participant"],["Preparing: ONMIPA-PT and IMC","University math olympiads"]]},
-    {title:"Organisations", items:[["DEPDIKMAT (Departemen Pendidikan Matematika)","Vice chair, Sep 2026–present"],["SPARTA 26 (Sport and Art Mathematic)","Vice chair of the organising committee, Oct 2026"],["Class arts night (PENSI Angkatan)","Script lead"],["Course representative","Liaison between class and lecturer"]]},
-    {title:"Learning", items:[["Asah led by Dicoding","Front-End AI Developer track, 2026, in progress"],["Coding Camp 2026 by DBS Foundation","Full-Stack Developer track"],["Microsoft Elevate Training Center × Dicoding","Python, data processing, Microsoft Fabric, machine learning, generative AI on Azure"],["Digital Marketing Professional Certification","LPK Lentera Azzahra Center, Apr 2024"],["Languages","Indonesian, English (intermediate)"]]}
-  ];
-  const path = [
-    {when:"2026", what:"Mathematics, UNY", note:"First year, expected to graduate in 2030"},
-    {when:"2026", what:"Asah, Coding Camp, Microsoft Elevate", note:"Back-end, front-end, AI, cloud"},
-    {when:"Now", what:"Olympiad training", note:"Calculus and combinatorics"},
-    {when:"Next", what:"Research and study abroad", note:"Building toward a graduate scholarship"}
-  ];
-  document.getElementById("worklist").innerHTML = work.map(w =>
-    `<li><h3>${w.url ? `<a href="${w.url}">${w.name} ↗</a>` : w.name}</h3><span class="state${w.live ? " live" : ""}">${w.state}</span><p>${w.text}</p><div class="tags">${w.tags.map(t => `<span>${t}</span>`).join("")}</div></li>`).join("");
-  document.getElementById("cols").innerHTML = cols.map(c =>
-    `<div><h3>${c.title}</h3><ul>${c.items.map(([a,b]) => `<li>${a}<small>${b}</small></li>`).join("")}</ul></div>`).join("");
-  document.getElementById("pathrow").innerHTML = path.map(p =>
-    `<div><span>${p.when}</span><b>${p.what}</b><span>${p.note}</span></div>`).join("");
-
-}
-</script>
 </body>
 </html>
